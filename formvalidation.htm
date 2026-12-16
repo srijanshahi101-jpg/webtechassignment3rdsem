@@ -3,49 +3,7 @@
 <html>
 <head>
 <title>HTML FORM VALIDATION</title>
-<style>
-
-  body {
-    background-color: beige;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 75vh;
-    flex-direction: column;
-  }
-
-  form {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    justify-content: center;
- 
-    margin: 0;
-   background-color: aliceblue;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-       min-height: 200px;
-       box-radius:10px;
-       
-  }
-  
-
-  .field{
-    display: flex;
-    align-items: center;
-
-  }
-
-
-  #name, #email, #password {
-    font-size: 10px;
-    color: red;
-    background-color: yellow;
-    padding: 10px;
-    margin: 10px;
-    border: 1px solid black;
-  }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <form>
@@ -73,6 +31,8 @@
     <label for="male">Male</label>
     <input type="radio" id="female" name="gender" value="female">
     <label for="female">Female</label>
+    <label for="other">Other</label>
+    <input type="radio" id="other" name="gender" value="other">
   </div>
 
   <input type="submit" value="Submit">
